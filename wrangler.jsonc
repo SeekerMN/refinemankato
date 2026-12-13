@@ -1,0 +1,8 @@
+{
+  // The Worker name in Cloudflare must match this name exactly.
+  "name": "refinemankato",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./public"
+  }
+}
