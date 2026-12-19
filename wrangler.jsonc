@@ -1,8 +1,6 @@
 {
-  // The Worker name in Cloudflare must match this name exactly.
+  // Cloudflare Pages config. The name must match the Pages project exactly.
   "name": "refinemankato",
-  "compatibility_date": "2026-12-13",
-  "assets": {
-    "directory": "./public"
-  }
+  "pages_build_output_dir": "./public",
+  "compatibility_date": "2026-12-19"
 }
